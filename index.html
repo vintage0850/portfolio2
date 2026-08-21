@@ -1,0 +1,348 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>vintage0850 - ポートフォリオ</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            line-height: 1.6;
+            color: #333;
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            min-height: 100vh;
+            padding: 20px;
+        }
+        
+        .container {
+            max-width: 900px;
+            margin: 0 auto;
+            background: white;
+            border-radius: 12px;
+            box-shadow: 0 10px 40px rgba(0,0,0,0.2);
+            overflow: hidden;
+        }
+        
+        header {
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            color: white;
+            padding: 40px 20px;
+            text-align: center;
+        }
+        
+        header h1 {
+            font-size: 2.5em;
+            margin-bottom: 10px;
+        }
+        
+        .subtitle {
+            font-size: 1.2em;
+            opacity: 0.9;
+            margin-bottom: 20px;
+        }
+        
+        .social-links {
+            margin-top: 20px;
+        }
+        
+        .social-links a {
+            color: white;
+            text-decoration: none;
+            margin: 0 15px;
+            font-weight: bold;
+            transition: opacity 0.3s;
+        }
+        
+        .social-links a:hover {
+            opacity: 0.7;
+        }
+        
+        .content {
+            padding: 40px;
+        }
+        
+        section {
+            margin-bottom: 40px;
+        }
+        
+        section h2 {
+            color: #667eea;
+            border-bottom: 3px solid #667eea;
+            padding-bottom: 10px;
+            margin-bottom: 20px;
+            font-size: 1.8em;
+        }
+        
+        .project {
+            background: #f8f9fa;
+            padding: 20px;
+            margin-bottom: 15px;
+            border-left: 4px solid #667eea;
+            border-radius: 4px;
+            transition: transform 0.3s;
+        }
+        
+        .project:hover {
+            transform: translateX(5px);
+        }
+        
+        .project h3 {
+            color: #333;
+            margin-bottom: 8px;
+            font-size: 1.3em;
+        }
+        
+        .project .description {
+            color: #666;
+            margin-bottom: 10px;
+        }
+        
+        .project .tech {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 8px;
+        }
+        
+        .tech-tag {
+            background: #667eea;
+            color: white;
+            padding: 4px 12px;
+            border-radius: 20px;
+            font-size: 0.85em;
+            font-weight: bold;
+        }
+        
+        .project-link {
+            color: #667eea;
+            text-decoration: none;
+            font-weight: bold;
+            margin-top: 10px;
+            display: inline-block;
+        }
+        
+        .project-link:hover {
+            text-decoration: underline;
+        }
+        
+        .skills {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+            gap: 15px;
+        }
+        
+        .skill-category {
+            background: #f0f4ff;
+            padding: 20px;
+            border-radius: 8px;
+            border: 2px solid #667eea;
+        }
+        
+        .skill-category h3 {
+            color: #667eea;
+            margin-bottom: 12px;
+        }
+        
+        .skill-category ul {
+            list-style: none;
+        }
+        
+        .skill-category li {
+            padding: 5px 0;
+            color: #666;
+        }
+        
+        .skill-category li:before {
+            content: "✓ ";
+            color: #667eea;
+            font-weight: bold;
+            margin-right: 8px;
+        }
+        
+        footer {
+            background: #f8f9fa;
+            padding: 20px;
+            text-align: center;
+            color: #666;
+            border-top: 1px solid #ddd;
+        }
+        
+        .contact-section {
+            background: #e3f2fd;
+            padding: 20px;
+            border-radius: 8px;
+            text-align: center;
+            border: 2px solid #667eea;
+        }
+        
+        .contact-section a {
+            color: #667eea;
+            text-decoration: none;
+            font-weight: bold;
+        }
+        
+        .contact-section a:hover {
+            text-decoration: underline;
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1>👨‍💻 vintage0850</h1>
+            <p class="subtitle">データ分析・自動化ツール開発エンジニア</p>
+            <p style="font-size: 1em; opacity: 0.95;">滋賀大学経済学部 | Python / GAS / 統計検定2級</p>
+            <div class="social-links">
+                <a href="https://github.com/vintage0850" target="_blank">GitHub</a>
+                <a href="mailto:vintage0850@gmail.com">Email</a>
+            </div>
+        </header>
+        
+        <div class="content">
+            <!-- About Section -->
+            <section>
+                <h2>🎯 自己紹介</h2>
+                <p>滋賀大学経済学部でデータ分析・ビジネス自動化に従事しています。Python、Google Apps Script（GAS）を使った業務効率化ツール、Webアプリケーション開発を得意としています。</p>
+            </section>
+            
+            <!-- Skills Section -->
+            <section>
+                <h2>💡 技術スキル</h2>
+                <div class="skills">
+                    <div class="skill-category">
+                        <h3>プログラミング言語</h3>
+                        <ul>
+                            <li>Python</li>
+                            <li>JavaScript/HTML/CSS</li>
+                            <li>Google Apps Script</li>
+                            <li>Kotlin（学習中）</li>
+                        </ul>
+                    </div>
+                    
+                    <div class="skill-category">
+                        <h3>技術・ツール</h3>
+                        <ul>
+                            <li>データ分析</li>
+                            <li>自動化ツール開発</li>
+                            <li>Web開発</li>
+                            <li>Git/GitHub</li>
+                        </ul>
+                    </div>
+                    
+                    <div class="skill-category">
+                        <h3>資格・知識</h3>
+                        <ul>
+                            <li>統計検定2級</li>
+                            <li>SQLデータベース基礎</li>
+                            <li>REST API設計</li>
+                        </ul>
+                    </div>
+                </div>
+            </section>
+            
+            <!-- Projects Section -->
+            <section>
+                <h2>🚀 主なプロジェクト</h2>
+                
+                <div class="project">
+                    <h3>🎯 Keiri シリーズ（複数バージョン）</h3>
+                    <p class="description">会計・財務データを視覚的に分析するWebアプリケーション。複数のバージョンを開発・改善中。</p>
+                    <div class="tech">
+                        <span class="tech-tag">HTML</span>
+                        <span class="tech-tag">JavaScript</span>
+                        <span class="tech-tag">データ分析</span>
+                    </div>
+                    <a href="https://github.com/vintage0850/Keiri" class="project-link">GitHub で確認 →</a>
+                </div>
+                
+                <div class="project">
+                    <h3>📱 Receipt App Demo</h3>
+                    <p class="description">レシート管理・自動分類アプリケーション。OCR機能とデータベース統合を実装予定。</p>
+                    <div class="tech">
+                        <span class="tech-tag">Python</span>
+                        <span class="tech-tag">Web開発</span>
+                        <span class="tech-tag">データ処理</span>
+                    </div>
+                    <a href="https://github.com/vintage0850/receipt-app-demo-2" class="project-link">GitHub で確認 →</a>
+                </div>
+                
+                <div class="project">
+                    <h3>✅ Todo App</h3>
+                    <p class="description">タスク管理アプリケーション。シンプルながら実用的な機能を備えています。</p>
+                    <div class="tech">
+                        <span class="tech-tag">Python</span>
+                        <span class="tech-tag">Web開発</span>
+                    </div>
+                    <a href="https://github.com/vintage0850/todo-app" class="project-link">GitHub で確認 →</a>
+                </div>
+                
+                <div class="project">
+                    <h3>🍽️ Student Meal</h3>
+                    <p class="description">学生向け食事管理・栄養分析ツール。データベースとAPI連携を実装。</p>
+                    <div class="tech">
+                        <span class="tech-tag">Python</span>
+                        <span class="tech-tag">データ分析</span>
+                        <span class="tech-tag">API</span>
+                    </div>
+                    <a href="https://github.com/vintage0850/student_meal" class="project-link">GitHub で確認 →</a>
+                </div>
+                
+                <div class="project">
+                    <h3>⏰ Shift（シフト管理）</h3>
+                    <p class="description">アルバイト・パート用のシフト管理システム。スケジューリング機能を搭載。</p>
+                    <div class="tech">
+                        <span class="tech-tag">HTML/CSS/JavaScript</span>
+                        <span class="tech-tag">スケジューリング</span>
+                    </div>
+                    <a href="https://github.com/vintage0850/Shift" class="project-link">GitHub で確認 →</a>
+                </div>
+                
+                <div class="project">
+                    <h3>🤖 AI Character</h3>
+                    <p class="description">AI技術を活用したキャラクター生成・管理システム。機械学習の応用。</p>
+                    <div class="tech">
+                        <span class="tech-tag">Python</span>
+                        <span class="tech-tag">AI/機械学習</span>
+                    </div>
+                    <a href="https://github.com/vintage0850/ai_character" class="project-link">GitHub で確認 →</a>
+                </div>
+            </section>
+            
+            <!-- Android Development Section -->
+            <section>
+                <h2>📱 Android開発について</h2>
+                <p>現在、Kotlinを使用したAndroidアプリケーション開発を進めています。Google Play Storeへのリリースを予定しており、以下の技術スタックで開発中です：</p>
+                <div style="background: #f0f4ff; padding: 20px; border-radius: 8px; margin-top: 15px; border-left: 4px solid #667eea;">
+                    <p><strong>開発環境：</strong> Android Studio（最新版）</p>
+                    <p><strong>ターゲットSDK：</strong> Android 35以上</p>
+                    <p><strong>言語：</strong> Kotlin</p>
+                    <p><strong>アーキテクチャ：</strong> MVVM + Repository パターン</p>
+                    <p><strong>公開予定：</strong> 2025年1月末</p>
+                </div>
+            </section>
+            
+            <!-- Contact Section -->
+            <section class="contact-section">
+                <h2>📧 お問い合わせ</h2>
+                <p>ご質問やお仕事のお問い合わせは以下までお願いします</p>
+                <p style="margin-top: 15px;">
+                    <a href="mailto:vintage0850@gmail.com">📧 vintage0850@gmail.com</a>
+                </p>
+                <p style="margin-top: 15px;">
+                    <a href="https://github.com/vintage0850" target="_blank">🔗 GitHub プロフィール</a>
+                </p>
+            </section>
+        </div>
+        
+        <footer>
+            <p>&copy; 2025 vintage0850. All rights reserved.</p>
+            <p>このポートフォリオはGitHub Pagesでホストされています</p>
+        </footer>
+    </div>
+</body>
+</html>
